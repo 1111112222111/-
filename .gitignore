@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+installer/
+release/
+*.asar
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Debug logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Electron-builder cache
+%LOCALAPPDATA%/electron-builder/
